@@ -1,6 +1,7 @@
 <img src=https://raw.githubusercontent.com/Brendan8c/movie/master/img/social-default.webp width="100%">
 
 # Поиск фильмов и сериалов по ID КиноПоиск
+# Сайт закрыт!
 
 #### :octocat: Привет друг! Это сайт-агрегатор открытых и закрытых видео-хостингов на наличие фильмов и сериалов.
 
